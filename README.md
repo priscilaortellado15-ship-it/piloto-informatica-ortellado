@@ -1,7 +1,9 @@
 # piloto-informatica-ortellado
 ortellado priscila saile 
+
 investigacion en perplexity: 
 https://www.perplexity.ai/session/41d54375-dccb-4853-9633-5202e938e8c6
+
 Normativa argentina de higiene y seguridad en el trabajo (punto de partida: Ley 19.587, Decreto 351/79 y Ley 24.557; verificalos en la búsqueda
 ## Normativa de higiene y seguridad aplicable
 
