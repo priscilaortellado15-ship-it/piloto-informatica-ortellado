@@ -1,6 +1,12 @@
 investigacion en perplexity 
 https://www.perplexity.ai/session/41d54375-dccb-4853-9633-5202e938e8c6
 
+pregunta 1: Normativa argentina de higiene y seguridad en el trabajo (punto de partida: Ley 19.587, Decreto 351/79 y Ley 24.557; verificalos en la búsqueda).
+
+pregunta 2: Peligros en la elaboración de alimentos: hornos, amasadoras, pisos resbaladizos y cámara frigorífica.
+
+pregunta 3: Elementos de protección personal y ergonomía en la elaboración y el reparto de alimentos.
+
 Normativa argentina de higiene y seguridad en el trabajo (punto de partida: Ley 19.587, Decreto 351/79 y Ley 24.557; verificalos en la búsqueda).
 ## Normativa de higiene y seguridad aplicable
 
