@@ -104,6 +104,3 @@ Las fuentes no cubrieron el reparto, así que lo que sigue es criterio general q
 - Si el reparto es en moto o auto, casco y mantenimiento del vehículo, y cobertura de ART también para ese personal.
 - Caja térmica o vehículo refrigerado para mantener la cadena de frío. Esto es un tema de calidad e inocuidad, no sólo de seguridad.
 
-## Lo que sigue
-
-Para el dossier: costear el EPP, definir el formulario de entrega por trabajador y pedir a un profesional de higiene y seguridad que mida las cargas contra las tablas de la Res. 295/2003.
